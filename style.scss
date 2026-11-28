@@ -287,3 +287,39 @@ footer {
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
 @import "svg-icons";
+
+/* Trust Issues Terminal - Article Styles */
+
+.callout {
+  padding: 16px 20px;
+  margin: 24px 0;
+  border-left: 4px solid;
+  border-radius: 4px;
+  background: rgba(128, 128, 128, 0.08);
+  font-size: 0.95em;
+}
+
+.memory {
+  border-color: #569f83;
+}
+
+.warning {
+  border-color: #d19a45;
+}
+
+.field-note {
+  border-color: #608dc5;
+}
+
+.under-the-hood {
+  border-color: #a17cbd;
+}
+
+.callout-title {
+  display: block;
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 0.85em;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
